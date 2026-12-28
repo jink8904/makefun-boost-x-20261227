@@ -1,5 +1,5 @@
 // Lists the Boost X post links recorded in POSTS.json.
-// Step 2: second post added; cumulative list now holds 2 posts.
+// Step 3: third post added; cumulative list now holds 3 posts.
 //
 // The file must hold an object shaped like { "posts": [url, ...] } with
 // between one and four entries. Every entry has to be a non-empty
